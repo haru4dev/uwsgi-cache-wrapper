@@ -1,0 +1,3 @@
+DEFAULT_TTL_SECONDS: int = 300
+
+
